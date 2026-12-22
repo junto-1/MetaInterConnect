@@ -40,4 +40,4 @@ Elige `meta-interconnect` en el menú.
 
 ## Código fuente / Patreon
 
-MetaInterConnect es *source-available*: el código fuente completo está disponible para supporters en [Patreon](https://www.patreon.com/junto). El binario de este repositorio es gratuito.
+MetaInterConnect es *source-available*: el código fuente completo está disponible para supporters en [Patreon](https://www.patreon.com/c/Junto777). El binario de este repositorio es gratuito.
